@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_daily"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="На день" />
+    <item
+        android:id="@+id/nav_global"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="Глобальные" />
+</menu>

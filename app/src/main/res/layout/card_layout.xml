@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <TextView
+        android:id="@+id/CardTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/placeholder_task_name"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000" />
+
+        <TextView
+            android:id="@+id/CardTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/placeholder_task_time"
+            android:textSize="18sp"
+            android:textColor="#666666" />
+        <TextView
+            android:id="@+id/CardNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/placeholder_task_note"
+            android:textSize="18sp"
+            android:textColor="#666666" />
+
+        <ImageButton
+            android:id="@+id/btnDeleteTask"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_gravity="center_vertical"
+            android:background="@color/red"
+            android:src="@android:drawable/ic_menu_delete"
+            android:padding="8dp"
+            app:tint="@color/white"/>
+
+</LinearLayout>
